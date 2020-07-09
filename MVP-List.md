@@ -21,3 +21,22 @@
 5. #### Search
     - Users can search for movies/series through text    <!-- Will have a text input as wide as the viewport --> <!-- It will have placeholder text="Search by title or genre" -->
     - Explore block shows media collections under text input    <!-- Explore block showing featured movies under text input -->
+6. #### Catalog/Profile (Home)
+    - Users have a home page as a catalog/profile of movies
+    - Users can dynamically update home page based on recently watched items    <!-- Dynamically updates based on recently watched items -->
+    - Users can view movies based on genre/type      <!-- Display the database tables based on genre and/or type -->
+    - Users can browse through a main banner of ten featured/trending movies
+    - Users can browse across five major collections: Disney, Pixar, Marvel, Star Wars, National Geography
+7. #### Media Player
+    - Users can play/pause movie
+    - Users can time-stamp movie
+
+
+## Bonus
+1. #### CRUD - Continue Watching
+    - Users can resume play where they left off. <!-- - Have a table of video "in-progress". --><!-- - They populate the row "Continue Watching" on the main Catalogue page. -->
+    - Users can watch from the beginning.
+2. #### "It's a small world after all..." Selecting app language
+    - Users can change the global site language
+3. #### Search
+    - Users can see suggested search results render per keystroke
