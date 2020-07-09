@@ -21,8 +21,8 @@
 5. #### Search
     - Users can search for media through text    <!-- Will have a text input as wide as the viewport --> <!-- It will have placeholder text="Search by title or genre" -->
     - Explore-block shows media collections under text input    <!-- Explore block showing featured movies under text input -->
-6. #### Catalog/Profile (Home)
-    - Users have a home page as a catalog/profile of movies
+6. #### Catalog (Home)
+    - Users have a catalog of movies as a home page
     - Users can dynamically update home page based on recently watched items    <!-- Dynamically updates based on recently watched items -->
     - Users can view movies based on genre/type      <!-- Display the database tables based on genre and/or type -->
     - Users can browse through a main banner of ten featured/trending movies
