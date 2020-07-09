@@ -10,7 +10,7 @@
     - Visitors can use a demo login to try the site   <!-- Demo login to look around the site. -->
     - Visitors must log in to enter site
     - Users arrive on home page when logged in   <!-- After the user is authenticated, we will go to the main profile page for that User. -->
-3. #### CRUD - User Profile Settings
+3. #### User Profile Settings - CRUD
     - Users can navigate profile options with drop-down menu   <!-- Add Drop down menu with profile option. -->
     - Users can edit profile name/avatar   <!-- The user will select a name and avatar. -->
     - Users can add profile with name/avatar    <!-- They will name the new profile. -->
@@ -32,7 +32,7 @@
 
 
 ## Bonus
-1. #### CRUD - Continue Watching
+1. #### Continue Watching - CRUD
     - Users can time-stamp movie by closing movie mid-run
     - Users can resume play where they left off. <!-- - Have a table of video "in-progress". --><!-- - They populate the row "Continue Watching" on the main Catalogue page. -->
     - Users can watch from the beginning.
