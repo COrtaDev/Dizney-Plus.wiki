@@ -2,7 +2,7 @@
 
 ## Features-List
 
-[User Auth](https://github.com/COrtaDev/Dizney-Plus/wiki/UserAuth)
+[User Auth](https://github.com/COrtaDev/Dizney-Plus/wiki/User-Auth)
     - When the user enters the app, they should arrive on a landing page:
         - This will ask them to sign up or log into their existing account
         - We will attempt to match the look and style of Disney+ while adding our own "Use Demo Log-in" button to allow the user to enter without using actual credentials.
