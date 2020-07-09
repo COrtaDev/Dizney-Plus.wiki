@@ -7,9 +7,9 @@
         - This will ask them to sign up or log into their existing account
         - We will attempt to match the look and style of Disney+ while adding our own "Use Demo Log-in" button to allow the user to enter without using actual credentials.
 2. ### CRUD - User Profile Settings
-        -Add Drop down menu profile option
-        - The user will select a name and avatar
-        - They will name the new profile
+    - Add Drop down menu profile option
+    - The user will select a name and avatar
+    - They will name the new profile
 3. ## Watch List - CRUD across many users
     - This will redirect to what is initially and empty watch list page
     - The user may select movies to add to this list.
