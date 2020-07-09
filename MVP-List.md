@@ -19,7 +19,7 @@
     - Users can add/remove movies to their watch list   <!-- The user may select movies to add to this list. -->
     <!-- - There will be a table for watchlist movies to be added, they will populate this page. -->
 5. #### Search
-    - Users can search for movies through text (more specific?)    <!-- Will have a text input as wide as the viewport --> <!-- It will have placeholder text="Search by title or genre" -->
+    - Users can search for movies by: title, actor, genre    <!-- Will have a text input as wide as the viewport --> <!-- It will have placeholder text="Search by title or genre" -->
     - Explore-block shows movies collections under text input    <!-- Explore block showing featured movies under text input -->
 6. #### Catalog (Home)
     - Users have a catalog of movies as a home page
