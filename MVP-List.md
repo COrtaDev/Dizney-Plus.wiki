@@ -20,7 +20,7 @@
     <!-- - There will be a table for watchlist movies to be added, they will populate this page. -->
 5. #### Search
     - Users can search for movies/series through text    <!-- Will have a text input as wide as the viewport --> <!-- It will have placeholder text="Search by title or genre" -->
-    - Explore block shows media collections under text input    <!-- Explore block showing featured movies under text input -->
+    - Explore-block shows media collections under text input    <!-- Explore block showing featured movies under text input -->
 6. #### Catalog/Profile (Home)
     - Users have a home page as a catalog/profile of movies
     - Users can dynamically update home page based on recently watched items    <!-- Dynamically updates based on recently watched items -->
