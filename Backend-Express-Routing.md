@@ -1,5 +1,5 @@
 ## Main Component Routes
 
-#### /sign-up
+### /sign-up
   - get
-  - get
+  - post
