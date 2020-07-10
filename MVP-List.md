@@ -16,19 +16,19 @@
     - Users can add profile with name/avatar    <!-- They will name the new profile. -->
 4. #### Watch List - CRUD across watch list items
     - Users have a watch list that is initially empty    <!-- This will redirect to what is initially and empty watch list page. -->
-    - Users can add/remove movies to their watch list   <!-- The user may select movies to add to this list. -->
-    <!-- - There will be a table for watchlist movies to be added, they will populate this page. -->
+    - Users can add/remove videos to their watch list   <!-- The user may select videos to add to this list. -->
+    <!-- - There will be a table for watchlist videos to be added, they will populate this page. -->
 5. #### Search
-    - Users can search for movies by:
+    - Users can search for videos by:
        - Title
        - Actor
        - Genre    <!-- Will have a text input as wide as the viewport --> <!-- It will have placeholder text="Search by title or genre" -->
-    - Explore-block shows movies collections under text input    <!-- Explore block showing featured movies under text input -->
+    - Explore-block shows video collections under text input    <!-- Explore block showing featured videos under text input -->
 6. #### Catalog (Home)
-    - Users have a catalog of movies as a home page
+    - Users have a catalog of videos as a home page
     - Users can dynamically update home page based on recently watched items    <!-- Dynamically updates based on recently watched items -->
-    - Users can view movies based on genre/type      <!-- Display the database tables based on genre and/or type -->
-    - Users can browse through a main banner of ten featured/trending movies
+    - Users can view videos based on genre/type      <!-- Display the database tables based on genre and/or type -->
+    - Users can browse through a main banner of ten featured/trending videos
     - Users can browse across five major collections:
       - Disney
       - Pixar
@@ -36,12 +36,12 @@
       - Star Wars
       - National Geography
 7. #### Media Player
-    - Users can play/pause movie
+    - Users can play/pause videos
 
 
 ## Bonus
 1. #### Continue Watching - CRUD
-    - Users can time-stamp movie by closing movie mid-run
+    - Users can time-stamp video by closing it mid-run
     - Users can resume play where they left off. <!-- - Have a table of video "in-progress". --><!-- - They populate the row "Continue Watching" on the main Catalogue page. -->
     - Users can watch from the beginning.
 2. #### "It's a small world after all..." Selecting app language
