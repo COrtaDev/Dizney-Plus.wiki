@@ -12,8 +12,9 @@
     - Users arrive on home page when logged in   <!-- After the user is authenticated, we will go to the main profile page for that User. -->
 3. #### User Profile Settings - CRUD
     - Users can navigate profile options with drop-down menu   <!-- Add Drop down menu with profile option. -->
-    - Users can edit profile name/avatar   <!-- The user will select a name and avatar. -->
     - Users can add profile with name/avatar    <!-- They will name the new profile. -->
+    - Users can edit profile name/avatar   <!-- The user will select a name and avatar. -->
+    - Users can delete profile
 4. #### Watch List - CRUD across watch list items
     - Users have a watch list that is initially empty    <!-- This will redirect to what is initially and empty watch list page. -->
     - Users can add/remove videos to their watch list   <!-- The user may select videos to add to this list. -->
