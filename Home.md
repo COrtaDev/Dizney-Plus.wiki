@@ -1,5 +1,5 @@
 # Dizney+ wiki!
-Welcome to the Dizney+ Wiki where you can find documention on how we cloned Disney+.
+Welcome to our wiki where you can find documention on how we cloned Disney+.
 # Dizney+ Design Documents
 - [MVP List](https://github.com/COrtaDev/Dizney-Plus/wiki/MVP-List)
 - [Backend Express Routing](https://github.com/COrtaDev/Dizney-Plus/wiki/Backend-Express-Routing)
