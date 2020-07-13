@@ -35,7 +35,7 @@
         - Marvel
         - Star Wars
         - National Geography
-7. #### videos Player
+7. #### Videos Player
     - Users can play/pause movie
     - Users can time-stamp movie
 
