@@ -4,4 +4,4 @@ Welcome to our wiki where you can find documention on how we cloned Disney+.
 - [MVP List](https://github.com/COrtaDev/Dizney-Plus/wiki/MVP-List)
 - [Backend Express Routing](https://github.com/COrtaDev/Dizney-Plus/wiki/Backend-Express-Routing)
 - [Schema](https://github.com/COrtaDev/Dizney-Plus/wiki/Schema)
-- [Wireframe](https://github.com/COrtaDev/Dizney-Plus/blob/wireframe-routing-schema/wireframes.md)
+- [Wireframe](https://github.com/COrtaDev/Dizney-Plus/blob/master/wireframes.md)
